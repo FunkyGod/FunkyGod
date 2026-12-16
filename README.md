@@ -9,6 +9,7 @@
 ## 🧭 关于我
 
 - 🤖 **AI 应用落地**：视频理解与自动剪辑（YOLO + Qwen）、AI 小说创作、资讯 Agent
+- 🧠 **AI 信仰者**：相信 AI 正在重写所有软件的生产方式，全面拥抱人工智能
 - 🎮 **独立游戏**：像素解谜游戏、三消微信小游戏、Canvas/Web 小工具
 - 🧊 **3D Web**：Three.js 三维交互（云端佛堂、人体解剖浏览器、咖啡 3D）
 - 📱 **微信小程序**：健身打卡、运动健康数据、记账、占卜
@@ -35,12 +36,37 @@
 
 </div>
 
+## 🤖 AI · 人工智能关注方向
+
+<div align="center">
+
+![LLM](https://img.shields.io/badge/LLM-大语言模型-7C3AED?style=flat-square&logo=openai&logoColor=white)
+![Agent](https://img.shields.io/badge/Agent-智能体-7C3AED?style=flat-square&logo=autogen&logoColor=white)
+![Multimodal](https://img.shields.io/badge/多模态-VLM-7C3AED?style=flat-square&logo=qwen&logoColor=white)
+![AIGC](https://img.shields.io/badge/AIGC-内容生成-7C3AED?style=flat-square&logo=huggingface&logoColor=white)
+![CV](https://img.shields.io/badge/Computer%20Vision-计算机视觉-7C3AED?style=flat-square&logo=opencv&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-检索增强-7C3AED?style=flat-square)
+
+![Ollama](https://img.shields.io/badge/Ollama-本地模型部署-111111?style=flat-square&logo=ollama&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-模型生态-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![OpenAI](https://img.shields.io/badge/OpenAI-API生态-412991?style=flat-square&logo=openai&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-应用框架-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+
+</div>
+
+- 🔬 **多模态大模型实战派**：用 Qwen-VL 做足球集锦的语义复核选段，视觉-语言模型的工程化落地
+- ✍️ **LLM 应用工程**：AI 小说创作引擎、AI 资讯 Agent、LLM 统一网关（new-api）——让模型真正干活
+- 👁 **计算机视觉科班**：从 GAN / 高光谱图像研究时代一路走来，YOLO 检测管线工程化
+- 🧠 **持续关注**：Agent 框架演进、RAG、本地模型部署（Ollama）、AIGC 工作流、具身智能
+
 ## 🔭 最近在折腾
 
 - 🍬 糖果三消 × 定向喷绘 × 同色共鸣的**微信小游戏**
 - 🛕 Three.js 夜景**三维云端佛堂**：供奉上香交互 + 安卓产品规划
 - ✍️ **AI 小说创作引擎**：让模型按故事会风格连续产出短篇
 - ⚽ 足球集锦**自动剪辑流水线**：规则信号 + YOLO + Qwen 语义复核选段
+- 🤖 AI 与**人工智能驱动的开发工作流**：用 Agent 写代码、做产品、玩游戏
 - 🏃 健身运动指导与**健康数据持续管理**小程序
 
 ## ⚙️ GitHub 统计
@@ -60,7 +86,7 @@
 
 | 项目 | 简介 | 技术亮点 |
 |------|------|----------|
-| 🐔 [chicken-dispatch-game](https://github.com/FunkyGod/chicken-dispatch-game) | 像素风小鸡调度解谜：50 个农场关卡、5 条车道、3 个车位 | Canvas、像素美术、关卡设计 |
+| 🐔 [chicken-dispatch-game](https://github.com/FunkyGod/chicken-dispatch-game) | 像素风小鸡调度解谜：50 个农场关卡、5!条车道、3 个车位 | Canvas、像素美术、关卡设计 |
 | ⚽ [football-auto-editor](https://github.com/FunkyGod/football-auto-editor) | 本机运行的足球集锦自动剪辑，一键输出分享级成片 | YOLO + Qwen 语义复核、FFmpeg、FastAPI |
 | 🧍 [human-atlas](https://github.com/FunkyGod/human-atlas) | 开源 3D 人体解剖浏览器：2234 组可选网格、系统分层、爆炸视图 | Three.js、BodyParts3D、Vercel |
 | 📖 [novelist](https://github.com/FunkyGod/novelist) | 短篇小说集 · 故事会风格 | 创意写作 |
